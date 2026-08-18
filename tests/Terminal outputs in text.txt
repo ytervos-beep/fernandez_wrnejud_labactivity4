@@ -1,0 +1,227 @@
+Welcome to the IT Support Ticket Queue System.
+By: Wrnejud Fernandez
+
+1. Run IT Support Desk Program
+2. Run Unit Tests
+Select mode (1 or 2): 1
+
+¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸IT support ticket queue¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸
+
+QUEUE:
+Empty
+
+Actions:
+1. Add ticket
+2. Clear ticket
+3. Clear all tickets
+4. Exit program
+
+Select an action: 1
+Enter ticket ID: 2001
+Is this a priority ticket? (y/n): n
+Ticket 2001 added.
+
+¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸IT support ticket queue¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸
+
+QUEUE:
+Currently serving: 2001
+
+Actions:
+1. Add ticket
+2. Clear ticket
+3. Clear all tickets
+4. Exit program
+
+Select an action: 1
+Enter ticket ID: 2002
+Is this a priority ticket? (y/n): n
+Ticket 2002 added.
+
+¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸IT support ticket queue¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸
+
+QUEUE:
+Currently serving: 2001
+2002
+
+Actions:
+1. Add ticket
+2. Clear ticket
+3. Clear all tickets
+4. Exit program
+
+Select an action: 1
+Enter ticket ID: 2003
+Is this a priority ticket? (y/n): n
+Ticket 2003 added.
+
+¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸IT support ticket queue¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸
+
+QUEUE:
+Currently serving: 2001
+2002
+2003
+
+Actions:
+1. Add ticket
+2. Clear ticket
+3. Clear all tickets
+4. Exit program
+
+Select an action: 1
+Enter ticket ID: 2004
+Is this a priority ticket? (y/n): n
+Ticket 2004 added.
+
+¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸IT support ticket queue¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸
+
+QUEUE:
+Currently serving: 2001
+2002
+2003
+2004
+
+Actions:
+1. Add ticket
+2. Clear ticket
+3. Clear all tickets
+4. Exit program
+
+Select an action: 1
+Enter ticket ID: 2005
+Is this a priority ticket? (y/n): n
+Ticket 2005 added.
+
+¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸IT support ticket queue¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸
+
+QUEUE:
+Currently serving: 2001
+2002
+2003
+2004
+2005
+
+Actions:
+1. Add ticket
+2. Clear ticket
+3. Clear all tickets
+4. Exit program
+
+Select an action: 1
+Enter ticket ID: 2006
+Is this a priority ticket? (y/n): n
+Ticket 2006 added.
+
+¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸IT support ticket queue¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸
+
+QUEUE:
+Currently serving: 2001
+2002
+2003
+2004
+2005
+2006
+
+Actions:
+1. Add ticket
+2. Clear ticket
+3. Clear all tickets
+4. Exit program
+
+Select an action: 1
+Enter ticket ID: 2007
+Is this a priority ticket? (y/n): y
+Ticket 2007 added.
+
+¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸IT support ticket queue¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸
+
+QUEUE:
+Currently serving: 2007
+2001
+2002
+2003
+2004
+2005
+2006
+
+Actions:
+1. Add ticket
+2. Clear ticket
+3. Clear all tickets
+4. Exit program
+
+Select an action: 2
+Enter ticket ID to clear: 2007
+Ticket 2007 removed from the queue.
+
+¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸IT support ticket queue¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸
+
+QUEUE:
+Currently serving: 2001
+2002
+2003
+2004
+2005
+2006
+
+Actions:
+1. Add ticket
+2. Clear ticket
+3. Clear all tickets
+4. Exit program
+
+Select an action: 2
+Enter ticket ID to clear: 2005
+Ticket 2005 removed from the queue.
+
+¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸IT support ticket queue¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸
+
+QUEUE:
+Currently serving: 2001
+2002
+2003
+2004
+2006
+
+Actions:
+1. Add ticket
+2. Clear ticket
+3. Clear all tickets
+4. Exit program
+
+Select an action: 3
+All tickets cleared.
+
+¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸IT support ticket queue¸,ø¤°º¤ø,¸¸,ø¤º°`°º¤ø,¸
+
+QUEUE:
+Empty
+
+Actions:
+1. Add ticket
+2. Clear ticket
+3. Clear all tickets
+4. Exit program
+
+Select an action: 4
+
+Thank you for using the program!
+
+PS C:\Users\Acer\Downloads\Documents\Software Design Lab\Lab4> python -u "c:\Users\Acer\Downloads\Documents\Software Design Lab\Lab4\source_code\fernandez_wrnejud_labactivity4.py"
+
+Welcome to the IT Support Ticket Queue System.
+By: Wrnejud Fernandez
+
+1. Run IT Support Desk Program
+2. Run Unit Tests
+Select mode (1 or 2): 2
+
+Running Unit Tests...
+
+test_add_ticket_ordering (__main__.TestTicketQueue.test_add_ticket_ordering) ... ok
+test_clear_all_tickets (__main__.TestTicketQueue.test_clear_all_tickets) ... ok
+test_clear_specific_ticket (__main__.TestTicketQueue.test_clear_specific_ticket) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

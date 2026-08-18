@@ -1,0 +1,23 @@
+How to Run the Program
+
+	1. Open your terminal, command prompt, or WSL environment.
+	2. Navigate to the directory containing the source code by typing:
+	   cd source_code
+	3. Execute the Python script by running:
+	   python fernandez_wrnejud_labactivity4.py 
+
+How to Use the Program
+Upon launching the program, you will be greeted with a startup menu asking you to choose a mode:
+
+Option 1 (Run IT Support Desk Program): This opens the main application. You will see a 4-option menu:
+1. Add ticket: Prompts you to enter a ticket ID and specify if it is a priority. Priority tickets (y) jump to the front of the queue, while standard tickets (n) go to the back.
+2. Clear ticket: Prompts you for a specific ticket ID and removes it from the queue if it exists.
+3. Clear all tickets: Completely empties the current queue.
+4. Exit program: Closes the application.
+
+Option 2 (Run Unit Tests): This automatically runs the built-in test suite to verify the logic of the queue ordering, ticket deletion, and complete clearing operations.
+
+Program Limitations
+	• The system operates entirely in your computer's temporary memory. Once you exit the script, all program data is permanently lost.
+	• The application runs in the command-line console and lacks a GUI.
+	• The system does not strictly prevent the creation of duplicate ticket IDs or empty string inputs, which could lead to confusion in a real-world scenario.
